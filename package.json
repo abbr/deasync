@@ -1,6 +1,6 @@
 {
   "name": "deasync",
-  "version": "0.1.32",
+  "version": "0.1.33",
   "description": "Turns async function into sync via JavaScript wrapper of Node event loop",
   "main": "index.js",
   "author": "Vladimir Kurchatkin <vladimir.kurchatkin@gmail.com>",
@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "bindings": "^1.5.0",
-    "node-addon-api": "^1.7.1"
+    "node-addon-api": "^8.9.2"
   },
   "repository": {
     "type": "git",
